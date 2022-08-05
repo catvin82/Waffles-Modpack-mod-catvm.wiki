@@ -1,1 +1,1 @@
- In Depth Mod installation guide:
+ In Depth Mod installation guide
