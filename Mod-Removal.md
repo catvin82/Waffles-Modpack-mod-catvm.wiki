@@ -1,0 +1,1 @@
+If you would like to have your mod removed from the modpack for any reason, please create an issue on the main branch under the tag: Mod Removal
