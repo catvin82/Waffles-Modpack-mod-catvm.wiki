@@ -29,15 +29,15 @@ Pre-2: Open "File Exlporer" -->
 
 8: Open The file you unzipped earlier
 
-9: Copy-paste the files inside "mp1" and "mp2" to the "mods folder".
+9: Copy-paste the files inside "mods1" to the "mods folder".
 
-10: Double click "Quilt-Launcher-1.18.2.jar" (or a similar file)
+10: Double click "fabricX.X.X.jar" (or a similar file)
 
 10-1: I have left an exe in the main branch, installed seperatly to the rest of the modpack (does the same thing)
 
 11: Install quilt through the program.
 
-12: launch minecraft on "quilt launcher 1.18.2" (or similar)
+12: launch minecraft on "Fabric launcher X.X.X"
 
 13 : Good to go!
 
@@ -51,7 +51,7 @@ Linux (my platform) (less spicific)
 
 4: Get all the mods (.jar) and copy paste them in ~/.minecraft/mods/ (make sure there are no files there, If there are, put them in a folder elsewhere)
 
-5: In PolyMC, MutiMC, the Vinnila Launcher, or any other linux Minecraft launchers you may use, select quilt 1.18.2
+5: In PolyMC, MutiMC, the Vinnila Launcher, or any other linux Minecraft launchers you may use, select fabric 1.19.2
 
 6: Launch and You are good to go
 
@@ -71,7 +71,7 @@ Install Quilt
 
 Navigate to the downloads folder and find the file you downloaded. It will end with xxxxx-installer.jar. Right-click the file with your mouse and choose “Open”.
 
-Select "1.18.2" from the next screen
+Select "1.19.2" from the next screen
 
 Select “Install Client” from the next screen and click OK.
 
